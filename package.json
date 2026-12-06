@@ -1,0 +1,1 @@
+{"description":"make.fun bounty entry: What You'd Do With Your Last $100","engines":{"node":">=22"},"license":"MIT","name":"last-100-cdc04574","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
